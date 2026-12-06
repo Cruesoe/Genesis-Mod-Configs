@@ -12,6 +12,7 @@ Applies preferred settings to third-party mods installed alongside Genesis, the 
 Requires [b]Auto Mod Config (Continued)[/b]. The preset is applied the first time you launch with it. Later updates merge into your settings without overwriting changes you made yourself. To go back to the preset, use [b]Reset to Preset[/b] in Auto Mod Config's mod options.
 
 [h2]Compatibility[/h2]
+Not compatible with Exodus: Configs, since both set the same mods.
 Safe to add to an existing save.
 
 [h2]Credits[/h2]

@@ -21,6 +21,9 @@
       <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3586136174</steamWorkshopUrl>
     </li>
   </modDependencies>
+  <incompatibleWith>
+    <li>cruesoe.exodusconfigs</li>
+  </incompatibleWith>
   <loadAfter>
     <li>ferny.modconfigs</li>
   </loadAfter>
