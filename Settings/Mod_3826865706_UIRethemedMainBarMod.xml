@@ -4,7 +4,7 @@
     <groupsOnHover>True</groupsOnHover>
     <hoverToEdges>True</hoverToEdges>
     <cornerPanels />
-    <barItems>Date, Temperature, PlaySettings, Wind</barItems>
+    <barItems>Date, Temperature, Speed, PlaySettings, Wind</barItems>
     <barItemsVersion>1</barItemsVersion>
     <readoutIcons>True</readoutIcons>
     <hiddenMenuEntries />
