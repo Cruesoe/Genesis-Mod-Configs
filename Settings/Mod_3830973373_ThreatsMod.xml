@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+  <ModSettings Class="EraAppropriateThreats.ThreatSettings">
+    <method>ColonyLevel</method>
+    <levelsAhead>0</levelsAhead>
+    <keepRaids>False</keepRaids>
+    <replaceQuestRaiders>True</replaceQuestRaiders>
+  </ModSettings>
+</SettingsBlock>
