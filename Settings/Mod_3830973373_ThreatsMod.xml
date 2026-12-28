@@ -5,5 +5,13 @@
     <levelsAhead>0</levelsAhead>
     <keepRaids>False</keepRaids>
     <replaceQuestRaiders>True</replaceQuestRaiders>
+    <factionLevels>
+      <keys>
+        <li>Mechanoid</li>
+      </keys>
+      <values>
+        <li>Industrial</li>
+      </values>
+    </factionLevels>
   </ModSettings>
 </SettingsBlock>

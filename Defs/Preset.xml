@@ -2,6 +2,6 @@
     <ModlistConfigurator.ModlistPresetDef>
         <defName>GenesisConfigs</defName>
         <presetLabel>Genesis Configs</presetLabel>
-        <version>261227</version>
+        <version>261228</version>
     </ModlistConfigurator.ModlistPresetDef>
 </Defs>
