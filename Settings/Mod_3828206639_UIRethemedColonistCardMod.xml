@@ -52,12 +52,58 @@
     <offPortraitClicks />
     <cardLayouts>
       <keys>
+        <li>Building</li>
         <li>Person</li>
         <li>GrowingZone</li>
         <li>Plant</li>
-        <li>Building</li>
       </keys>
       <values>
+        <li>
+          <rows>
+            <li>
+              <group>True</group>
+              <align>Fixed</align>
+              <cells>
+                <li>
+                  <block>HitPoints</block>
+                  <width>2</width>
+                </li>
+                <li>
+                  <block>Power</block>
+                </li>
+                <li>
+                  <block>Fuel</block>
+                </li>
+                <li>
+                  <block>Battery</block>
+                </li>
+                <li>
+                  <block>Stat:Comfort</block>
+                </li>
+                <li>
+                  <block>Stat:Beauty</block>
+                </li>
+              </cells>
+            </li>
+            <li>
+              <cells>
+                <li>
+                  <block>Quality</block>
+                </li>
+              </cells>
+            </li>
+            <li>
+              <splitter>True</splitter>
+            </li>
+            <li>
+              <cells>
+                <li>
+                  <block>InfoText</block>
+                </li>
+              </cells>
+            </li>
+          </rows>
+        </li>
         <li>
           <rows>
             <li>
@@ -202,53 +248,6 @@
                 </li>
                 <li>
                   <block>PlantState</block>
-                </li>
-              </cells>
-            </li>
-          </rows>
-        </li>
-        <li>
-          <rows>
-            <li>
-              <group>True</group>
-              <align>Fixed</align>
-              <cells>
-                <li>
-                  <block>HitPoints</block>
-                  <width>2</width>
-                </li>
-                <li>
-                  <block>Power</block>
-                </li>
-                <li>
-                  <block>Fuel</block>
-                </li>
-                <li>
-                  <block>Battery</block>
-                </li>
-                <li>
-                  <block>Stat:Comfort</block>
-                </li>
-                <li>
-                  <block>Stat:Beauty</block>
-                </li>
-              </cells>
-            </li>
-            <li>
-              <cells>
-                <li>
-                  <block>Quality</block>
-                </li>
-              </cells>
-            </li>
-            <li>
-              <splitter>True</splitter>
-              <cells />
-            </li>
-            <li>
-              <cells>
-                <li>
-                  <block>InfoText</block>
                 </li>
               </cells>
             </li>

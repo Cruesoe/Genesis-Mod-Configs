@@ -874,11 +874,11 @@
       <li>type:RimWorld.Designator_Mine</li>
       <li>type:RimWorld.Designator_RemoveFloor</li>
       <li>type:RimWorld.Designator_AreaAllowedExpand</li>
-      <li>type:RimWorld.Designator_Deconstruct</li>
       <li>type:RimWorld.Designator_Cancel</li>
       <li>type:RimWorld.Designator_PlantsCut</li>
       <li>type:RimWorld.Designator_ZoneAdd_Growing</li>
       <li>type:PlanningExtended.Designators.PlanWallsDesignator</li>
+      <li>type:RimWorld.Designator_Deconstruct</li>
     </favourites>
     <hiddenItems />
     <wrapped>

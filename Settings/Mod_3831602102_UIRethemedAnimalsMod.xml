@@ -13,7 +13,6 @@
       <li>kind:Sheep</li>
       <li>kind:Donkey</li>
       <li>kind:Dryad_Basic</li>
-      <li>kind:Wolf_Great</li>
       <li>kind:Badger</li>
       <li>kind:Dryad_Carrier</li>
       <li>kind:Cow</li>
@@ -21,6 +20,7 @@
       <li>kind:Muffalo</li>
       <li>kind:Thrumbo</li>
       <li>kind:Wolf_Arctic</li>
+      <li>kind:Wolf_Great</li>
     </collapsed>
     <columns />
     <openSettings>

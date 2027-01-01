@@ -4,6 +4,6 @@
     <genericAmmo>True</genericAmmo>
     <ShowTutorialPopup>False</ShowTutorialPopup>
     <fasterRepeatShots>True</fasterRepeatShots>
-    <enableCIWS>False</enableCIWS>
+    <enableCIWS>True</enableCIWS>
   </ModSettings>
 </SettingsBlock>
