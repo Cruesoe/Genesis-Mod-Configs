@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+  <ModSettings Class="UIRethemed.ColonistPortrait.UIRethemedColonistPortraitSettings">
+    <maxRows>1</maxRows>
+    <frameBackgroundStyle>None</frameBackgroundStyle>
+    <frameOpacity>1</frameOpacity>
+    <frameOutline>False</frameOutline>
+    <frameClick>Click</frameClick>
+    <titles>True</titles>
+    <nameBox>False</nameBox>
+    <titleBold>True</titleBold>
+    <moodBar>True</moodBar>
+    <weaponsPicked>True</weaponsPicked>
+    <weaponSidearms>False</weaponSidearms>
+    <draftBadge>False</draftBadge>
+    <deadBreakOutBottom>False</deadBreakOutBottom>
+    <deadBreakOut>True</deadBreakOut>
+    <sleepBreakOutSides>True</sleepBreakOutSides>
+    <sleepBreakOutBottom>False</sleepBreakOutBottom>
+    <modPortraits>
+      <keys />
+      <values />
+    </modPortraits>
+    <openSettings>
+      <li>Frames</li>
+      <li>Bar</li>
+      <li>Layout</li>
+      <li>Pawn</li>
+      <li>Mood</li>
+      <li>Portraits</li>
+      <li>Drafted</li>
+      <li>Weapons</li>
+    </openSettings>
+  </ModSettings>
+</SettingsBlock>

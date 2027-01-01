@@ -1,19 +1,16 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
   <ModSettings Class="UIRethemed.Architect.UIRethemedArchitectSettings">
     <widthScale>2</widthScale>
-    <heightScale>0.799999952</heightScale>
-    <detailsCompact>True</detailsCompact>
+    <heightScale>0.789999962</heightScale>
     <backgroundOpacity>0.599999964</backgroundOpacity>
-    <labels>False</labels>
+    <itemSize>78</itemSize>
+    <labelsOver>False</labelsOver>
     <stockOutline>False</stockOutline>
-    <focusSearch>True</focusSearch>
-    <groupsColumn>True</groupsColumn>
-    <hideWhilePlacing>True</hideWhilePlacing>
-    <favouritesDial>True</favouritesDial>
     <version>2</version>
     <keepSeparate />
     <nestsOff />
+    <categorySorts />
     <detailStats>
       <li>Work</li>
       <li>Beauty</li>
@@ -30,7 +27,9 @@
     <openSettings>
       <li>Window</li>
       <li>Dial</li>
+      <li>Cards</li>
     </openSettings>
+    <helpFolded />
     <layout>
       <nodes>
         <li>
@@ -364,6 +363,14 @@
               <children />
             </li>
             <li>
+              <key>Ferny_FloorsSynthetic</key>
+              <children />
+            </li>
+            <li>
+              <key>Ferny_FloorsFree</key>
+              <children />
+            </li>
+            <li>
               <key>Floors</key>
               <children />
             </li>
@@ -473,6 +480,10 @@
             </li>
             <li>
               <key>VF_Vehicles</key>
+              <children />
+            </li>
+            <li>
+              <key>Ferny_OrbitalTransport</key>
               <children />
             </li>
             <li>
@@ -864,9 +875,58 @@
       <li>type:RimWorld.Designator_RemoveFloor</li>
       <li>type:RimWorld.Designator_AreaAllowedExpand</li>
       <li>type:RimWorld.Designator_Deconstruct</li>
+      <li>type:RimWorld.Designator_Cancel</li>
+      <li>type:RimWorld.Designator_PlantsCut</li>
+      <li>type:RimWorld.Designator_ZoneAdd_Growing</li>
+      <li>type:PlanningExtended.Designators.PlanWallsDesignator</li>
     </favourites>
     <hiddenItems />
-    <wrapped />
-    <revealed />
+    <wrapped>
+      <li>-1539479053|NatureShrine_Large</li>
+      <li>-1539479053|NatureShrine_Small</li>
+      <li>-1539479053|GoldTile</li>
+    </wrapped>
+    <revealed>
+      <li>-1539479053|DrugLab</li>
+      <li>-1539479053|FueledSmithy</li>
+      <li>-1539479053|ElectricSmithy</li>
+      <li>-1539479053|CE_BarbedWire</li>
+      <li>-1539479053|sbz_TextileRack</li>
+      <li>-1539479053|sbz_MeatHook</li>
+      <li>-1539479053|MetalTile</li>
+      <li>-1539479053|SilverTile</li>
+      <li>-1427776950|sbz_OpenShelf</li>
+      <li>-1427776950|sbz_TwoTierDisplayShelf</li>
+      <li>-1427776950|sbz_DisplayShelf</li>
+      <li>-1427776950|sbz_SmallDisplayShelf</li>
+      <li>-1427776950|sbz_TallDisplayShelf</li>
+      <li>-1427776950|sbz_NarrowTallDisplayShelf</li>
+      <li>-1427776950|sbz_WideHangerShelf</li>
+      <li>-1427776950|sbz_HangerShelf</li>
+      <li>-1427776950|sbz_DisplayCabinet</li>
+      <li>-1427776950|sbz_NarrowDisplayCabinet</li>
+      <li>-1427776950|sbz_DisplayTable</li>
+      <li>-1427776950|sbz_RoundPedestal</li>
+      <li>-1427776950|sbz_TallCrate</li>
+      <li>-1427776950|sbz_Crate</li>
+      <li>-1427776950|sbz_MidCrate</li>
+      <li>-1427776950|sbz_SmallCrate</li>
+      <li>-1427776950|sbz_Pallet</li>
+      <li>-1427776950|sbz_HalfPallet</li>
+      <li>-1427776950|sbz_MiniPallet</li>
+      <li>-1427776950|sbz_TextileRack</li>
+      <li>-1427776950|sbz_Safe</li>
+      <li>-1427776950|sbz_Drum</li>
+      <li>-1427776950|TubeTelevision</li>
+      <li>-1427776950|Radio_Industrial</li>
+      <li>-1427776950|Joy_Arcade</li>
+      <li>-1427776950|Joy_InudstrialComputer</li>
+      <li>-1427776950|Ideogram</li>
+      <li>-1427776950|sbz_MeatHook</li>
+      <li>-1427776950|sbz_VerticalWeaponRack</li>
+      <li>-1427776950|sbz_HorizontalWeaponRack</li>
+      <li>-1427776950|sbz_WeaponRack</li>
+      <li>-1427776950|HeavyBridge</li>
+    </revealed>
   </ModSettings>
 </SettingsBlock>

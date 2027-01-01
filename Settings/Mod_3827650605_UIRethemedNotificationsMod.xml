@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
   <ModSettings Class="UIRethemed.Notifications.UIRethemedNotificationsSettings">
     <foldedSections />
@@ -7,8 +7,12 @@
     <dueSoonKinds>
       <keys>
         <li>UIRethemedNotifications_Ships</li>
+        <li>UIRethemedNotifications_Rituals</li>
+        <li>UIRethemedNotifications_Quests</li>
       </keys>
       <values>
+        <li>False</li>
+        <li>False</li>
         <li>False</li>
       </values>
     </dueSoonKinds>
@@ -16,26 +20,36 @@
     <fitWidth>True</fitWidth>
     <fitHeight>True</fitHeight>
     <calendarPicked />
+    <calendarKindsOff />
     <position>BottomRight</position>
     <sectionOrder>
       <li>Letters</li>
       <li>Alerts</li>
       <li>Events</li>
     </sectionOrder>
+    <letterTime>True</letterTime>
+    <closeAllLetters>False</closeAllLetters>
     <hiddenAlerts>
       <keys>
         <li>RimWorld.Alert_NeedResearchBench</li>
         <li>KeyzAllowUtilities.Alert_NoStorage</li>
+        <li>RimWorld.Alert_NeedBatteries</li>
+        <li>RimWorld.Alert_NeedBabyCribs</li>
+        <li>RimWorld.Alert_AnimalFilth</li>
+        <li>RimWorld.Alert_DateRitualComing</li>
       </keys>
       <values>
         <li>Need research bench</li>
         <li>Items with no storage (97)</li>
+        <li>Need batteries</li>
+        <li>Need baby cribs</li>
+        <li>Animal filth</li>
+        <li>Ritual opportunity soon</li>
       </values>
     </hiddenAlerts>
     <openSettings>
-      <li>Parts</li>
-      <li>Position</li>
       <li>Style</li>
+      <li>DueSoon</li>
     </openSettings>
   </ModSettings>
 </SettingsBlock>

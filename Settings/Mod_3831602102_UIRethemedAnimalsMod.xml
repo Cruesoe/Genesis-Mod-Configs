@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
   <ModSettings Class="UIRethemed.Animals.UIRethemedAnimalsSettings">
     <filters>False</filters>
@@ -9,12 +9,18 @@
     <helpFolded />
     <filterGroupsOpen />
     <collapsed>
-      <li>kind:Dryad_Carrier</li>
       <li>kind:Chicken</li>
       <li>kind:Sheep</li>
       <li>kind:Donkey</li>
       <li>kind:Dryad_Basic</li>
       <li>kind:Wolf_Great</li>
+      <li>kind:Badger</li>
+      <li>kind:Dryad_Carrier</li>
+      <li>kind:Cow</li>
+      <li>kind:Megasloth</li>
+      <li>kind:Muffalo</li>
+      <li>kind:Thrumbo</li>
+      <li>kind:Wolf_Arctic</li>
     </collapsed>
     <columns />
     <openSettings>

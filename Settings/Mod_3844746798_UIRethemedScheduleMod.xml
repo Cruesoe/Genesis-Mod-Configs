@@ -1,7 +1,28 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
   <ModSettings Class="UIRethemed.Schedule.UIRethemedScheduleSettings">
+    <groupSource>UIRethemedSchedule_ColonistPortrait</groupSource>
+    <foldedGroups />
     <hiddenActivities />
+    <activityLayout>
+      <nodes>
+        <li>
+          <key>Anything</key>
+        </li>
+        <li>
+          <key>Work</key>
+        </li>
+        <li>
+          <key>Joy</key>
+        </li>
+        <li>
+          <key>Sleep</key>
+        </li>
+        <li>
+          <key>Meditate</key>
+        </li>
+      </nodes>
+    </activityLayout>
     <templateList>
       <li>
         <id>def:UIRethemedSchedule_Standard</id>
@@ -43,5 +64,6 @@
       <li>Hours</li>
       <li>Window</li>
     </openSettings>
+    <helpFolded />
   </ModSettings>
 </SettingsBlock>

@@ -1,9 +1,8 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
   <ModSettings Class="UIRethemed.ColonistCard.UIRethemedColonistCardSettings">
-    <cardWidthSize2>0.800000012</cardWidthSize2>
+    <cardWidthSize2>0.699999988</cardWidthSize2>
     <skillProgress>False</skillProgress>
-    <skillNotches>False</skillNotches>
     <skillBarHeight>1</skillBarHeight>
     <hiddenNeeds>
       <li>VQE_Lifespan</li>
@@ -23,7 +22,9 @@
       <li>Comfort</li>
       <li>Beauty</li>
     </hiddenNeeds>
+    <shownNeeds />
     <hideDrugNeeds>True</hideDrugNeeds>
+    <needOrder />
     <kindWidths>
       <keys>
         <li>GrowingZone</li>
@@ -38,13 +39,23 @@
       <keys />
       <values />
     </kindHeights>
+    <kindPictures>
+      <keys />
+      <values />
+    </kindPictures>
+    <kindIcons>
+      <keys />
+      <values />
+    </kindIcons>
     <offPortraits />
     <offPortraitMarks />
+    <offPortraitClicks />
     <cardLayouts>
       <keys>
         <li>Person</li>
         <li>GrowingZone</li>
         <li>Plant</li>
+        <li>Building</li>
       </keys>
       <values>
         <li>
@@ -196,16 +207,61 @@
             </li>
           </rows>
         </li>
+        <li>
+          <rows>
+            <li>
+              <group>True</group>
+              <align>Fixed</align>
+              <cells>
+                <li>
+                  <block>HitPoints</block>
+                  <width>2</width>
+                </li>
+                <li>
+                  <block>Power</block>
+                </li>
+                <li>
+                  <block>Fuel</block>
+                </li>
+                <li>
+                  <block>Battery</block>
+                </li>
+                <li>
+                  <block>Stat:Comfort</block>
+                </li>
+                <li>
+                  <block>Stat:Beauty</block>
+                </li>
+              </cells>
+            </li>
+            <li>
+              <cells>
+                <li>
+                  <block>Quality</block>
+                </li>
+              </cells>
+            </li>
+            <li>
+              <splitter>True</splitter>
+              <cells />
+            </li>
+            <li>
+              <cells>
+                <li>
+                  <block>InfoText</block>
+                </li>
+              </cells>
+            </li>
+          </rows>
+        </li>
       </values>
     </cardLayouts>
     <offKinds />
-    <layoutVersion>2</layoutVersion>
+    <layoutVersion>3</layoutVersion>
     <openSettings>
-      <li>Pawns</li>
-      <li>Card</li>
-      <li>Needs</li>
       <li>Style</li>
     </openSettings>
     <tabOrder />
+    <hiddenTabs />
   </ModSettings>
 </SettingsBlock>

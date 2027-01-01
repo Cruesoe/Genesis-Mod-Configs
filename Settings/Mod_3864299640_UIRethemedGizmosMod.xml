@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+  <ModSettings Class="UIRethemed.Gizmos.UIRethemedGizmosSettings">
+    <rowGizmos>15</rowGizmos>
+    <cardHeight>0.850000024</cardHeight>
+    <readyMarks>True</readyMarks>
+    <gunCluster>False</gunCluster>
+    <plainLooks />
+    <hiddenRooms>
+      <li>Bedroom</li>
+    </hiddenRooms>
+    <folders>
+      <li>
+        <id>Folder_1</id>
+        <noName>True</noName>
+        <icon>folder-open</icon>
+        <open>False</open>
+        <keys>
+          <li>Verse.Command_Action|AdjustPosition</li>
+          <li>Verse.Command_Action|Improve</li>
+          <li>Verse.Command_Action|KUA_MultiSelect</li>
+        </keys>
+        <labels>
+          <li>Adjust Position (Default)</li>
+          <li>Improve</li>
+          <li>Selection tools</li>
+        </labels>
+        <copies />
+        <copyLabels />
+      </li>
+    </folders>
+    <nextFolder>2</nextFolder>
+    <hiddenKeys />
+    <hiddenLabels />
+    <gizmoOrder />
+    <multiBar>
+      <folders />
+      <hiddenKeys />
+      <hiddenLabels />
+      <gizmoOrder />
+    </multiBar>
+    <hotkeys />
+    <recentKeys>
+      <li>Verse.Command_Toggle|Draft</li>
+      <li>Verse.Command_SetBedOwnerType|kind</li>
+      <li>RimWorld.Designator_Install|Install</li>
+      <li>Verse.Command_Action|AssignOwner</li>
+      <li>Verse.Command_Action|FormCaravan</li>
+      <li>Verse.Command_Action|Uninstall</li>
+      <li>Verse.Command_Action|MineVein</li>
+      <li>Verse.Command_Action|Deconstruct</li>
+      <li>KeyzAllowUtilities.Command_Toggle_WithContext|ForbidOff</li>
+      <li>Verse.Command_Action|DeskLamp</li>
+      <li>Verse.Command_Action|Improve</li>
+      <li>Verse.Command_Action|KeepConvertingIcon</li>
+      <li>Verse.Command_Action|Haul</li>
+      <li>Verse.Command_Action|Hunt</li>
+      <li>Verse.Command_Action|WallBricks_MenuIcon</li>
+      <li>Verse.Command_Action|Halt</li>
+      <li>Verse.Command_VerbTarget|Attack</li>
+      <li>Verse.Command_Action|DoorSimple_Planks_MenuIcon</li>
+      <li>Verse.Command_Action|Dismiss</li>
+    </recentKeys>
+    <openCards>
+      <li>Layout</li>
+    </openCards>
+  </ModSettings>
+</SettingsBlock>
