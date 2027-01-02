@@ -2,7 +2,5 @@
 <SettingsBlock>
   <ModSettings Class="NiceBillTab.Settings">
     <RecipeListMode>1</RecipeListMode>
-    <TabHeight>703</TabHeight>
-    <ListingExtraWidth>22</ListingExtraWidth>
   </ModSettings>
 </SettingsBlock>

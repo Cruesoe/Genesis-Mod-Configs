@@ -2,28 +2,5 @@
 <SettingsBlock>
   <ModSettings Class="PlanningExtended.Settings.PlanningSettings">
     <startupPlanVisibility>Invisible</startupPlanVisibility>
-    <lastLoadedPlans />
-    <planDesignationSettings>
-      <keys>
-        <li>PlanWall</li>
-        <li>PlanFloors</li>
-        <li>PlanDoors</li>
-        <li>PlanObjects</li>
-      </keys>
-      <values>
-        <li>
-          <isVisible>False</isVisible>
-        </li>
-        <li>
-          <isVisible>False</isVisible>
-        </li>
-        <li>
-          <isVisible>False</isVisible>
-        </li>
-        <li>
-          <isVisible>False</isVisible>
-        </li>
-      </values>
-    </planDesignationSettings>
   </ModSettings>
 </SettingsBlock>

@@ -3,9 +3,5 @@
   <ModSettings Class="UIRethemed.LoadingScreen.UIRethemedLoadingScreenSettings">
     <showContent>False</showContent>
     <showOfficial>True</showOfficial>
-    <tipSetsOff />
-    <openSettings>
-      <li>Flight</li>
-    </openSettings>
   </ModSettings>
 </SettingsBlock>

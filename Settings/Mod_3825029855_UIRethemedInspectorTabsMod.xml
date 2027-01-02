@@ -1,39 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
   <ModSettings Class="UIRethemed.InspectorTabs.UIRethemedInspectorTabsSettings">
-    <hiddenWarnings />
     <partHealthNumbers>False</partHealthNumbers>
-    <foldedSkills />
     <interactiveInventory>True</interactiveInventory>
-    <hiddenNameplateTags />
     <colouredMoods>True</colouredMoods>
     <inventoryRows>2</inventoryRows>
     <dollScale>1.09000003</dollScale>
-    <tabWidths>
-      <keys />
-      <values />
-    </tabWidths>
-    <tabHeights>
-      <keys />
-      <values />
-    </tabHeights>
-    <hiddenColumns />
-    <columnsUnder>
-      <keys />
-      <values />
-    </columnsUnder>
-    <columnWidths>
-      <keys />
-      <values />
-    </columnWidths>
-    <hiddenLayers />
-    <openSettings>
-      <li>Tabs</li>
-      <li>Size</li>
-      <li>Health</li>
-      <li>Needs</li>
-      <li>Gear</li>
-      <li>Columns</li>
-    </openSettings>
   </ModSettings>
 </SettingsBlock>

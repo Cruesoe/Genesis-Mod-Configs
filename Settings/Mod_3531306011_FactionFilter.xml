@@ -66,6 +66,5 @@
 			<li>BS_Niflheim</li>
 		</allowedFactionDefNames>
 		<factionBiomeWeights />
-		<selectedFactionDefName>PirateYttakin</selectedFactionDefName>
 	</ModSettings>
 </SettingsBlock>

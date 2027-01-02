@@ -2,19 +2,5 @@
 <SettingsBlock>
   <ModSettings Class="UIRethemed.Plants.UIRethemedPlantsSettings">
     <peekingPlantsAround>None</peekingPlantsAround>
-    <plantKinds>
-      <keys />
-      <values />
-    </plantKinds>
-    <foldedKinds>
-      <li>UIRethemedPlants_AnimalFeed</li>
-      <li>UIRethemedPlants_Materials</li>
-      <li>UIRethemedPlants_Other</li>
-    </foldedKinds>
-    <harvestsFoldedKinds />
-    <openSettings>
-      <li>Picker</li>
-    </openSettings>
-    <helpFolded />
   </ModSettings>
 </SettingsBlock>
