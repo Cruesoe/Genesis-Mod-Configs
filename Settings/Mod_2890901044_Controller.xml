@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
   <ModSettings Class="CombatExtended.Settings">
-    <genericAmmo>True</genericAmmo>
     <fasterRepeatShots>True</fasterRepeatShots>
     <enableCIWS>True</enableCIWS>
   </ModSettings>
