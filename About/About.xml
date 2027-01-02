@@ -8,11 +8,7 @@
     <li>1.7</li>
   </supportedVersions>
   <packageId>cruesoe.genesismodconfigs</packageId>
-  <description>
-    Cruesoe's mod settings preset for the Genesis suite. Applies preferred settings to third-party mods installed alongside Genesis, the same way ferny's Mod Configs does for the original Progression modpack.
-
-    Includes the ferny's Mod Configs settings that apply to the Genesis Mod Pack, so ferny's Mod Configs is no longer needed alongside it.
-  </description>
+  <description>Cruesoe's mod settings preset for the Genesis suite. Sets up UI Rethemed's main bar for the Genesis pack, turns on Combat Extended's point-defense turrets, keeps beds assigned while colonists are away on caravans, and turns on a set of FrozenSnowFox Tweaks. Every other setting is left to you.</description>
   <modDependencies>
     <li>
       <packageId>Garethp.ModlistConfigurator</packageId>
