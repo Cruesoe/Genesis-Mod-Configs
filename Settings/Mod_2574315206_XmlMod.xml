@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+  <ModSettings Class="XmlExtensions.XmlModBaseSettings">
+    <dataDict>
+      <keys>
+        <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFTKAgeingRebalance</li>
+        <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFCSSmarterCleaning</li>
+        <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFConversionRitualEffectivenessOn</li>
+        <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFBetterQuestRewardsOn</li>
+        <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFFilthVanishesWithRainAndTime</li>
+        <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFLessDesirableLongTermFood</li>
+        <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFNoDefaultStorageSettings</li>
+        <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFPlantsGiveHay</li>
+        <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFRandyFixes</li>
+        <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFTidyCropTextures</li>
+        <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFWearMasksWithHats</li>
+        <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFBetterQuestRewardsDevilstrand</li>
+        <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFBetterQuestRewardsHyperweave</li>
+        <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFBetterQuestRewardsJade</li>
+        <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFBetterQuestRewardsLeather</li>
+        <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFBetterQuestRewardsObsidian</li>
+        <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFBetterQuestRewardsSynthread</li>
+        <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFConversionRETerribleChance</li>
+        <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFConversionREIneffectiveChance</li>
+        <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFConversionREEffectiveChance</li>
+        <li>FrozenSnowFox.FrozenSnowFoxTweaks;FSFConversionREMasterfulChance</li>
+      </keys>
+      <values>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>0.01</li>
+        <li>0.05</li>
+        <li>0.34</li>
+        <li>0.60</li>
+      </values>
+    </dataDict>
+  </ModSettings>
+</SettingsBlock>
