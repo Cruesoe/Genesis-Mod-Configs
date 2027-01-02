@@ -1,8 +1,0 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<SettingsBlock>
-  <ModSettings Class="UIRethemed.InfoCard.UIRethemedInfoCardSettings">
-    <twoColumns>True</twoColumns>
-    <sectionsBox>False</sectionsBox>
-    <recentBox>False</recentBox>
-  </ModSettings>
-</SettingsBlock>

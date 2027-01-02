@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<SettingsBlock>
-  <ModSettings Class="UIRethemed.LoadingScreen.UIRethemedLoadingScreenSettings">
-    <showContent>False</showContent>
-    <showOfficial>True</showOfficial>
-  </ModSettings>
-</SettingsBlock>
