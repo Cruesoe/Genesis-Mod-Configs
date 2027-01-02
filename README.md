@@ -1,6 +1,6 @@
 # Genesis: Configs
 
-Cruesoe's mod settings preset for the Genesis suite. Through Auto Mod Config, it sets up UI Rethemed's main bar for the Genesis pack, and turns on Combat Extended's point-defense turrets. Every other setting is left to you.
+Cruesoe's mod settings preset for the Genesis suite. Through Auto Mod Config, it sets up UI Rethemed's main bar for the Genesis pack, turns on Combat Extended's point-defense turrets, and keeps beds assigned while colonists are away on caravans. Every other setting is left to you.
 
 ## Discord
 

@@ -1,11 +1,12 @@
 [b]Cruesoe's mod settings preset for the Genesis suite.[/b]
 
-Sets up UI Rethemed's main bar for the Genesis pack, and turns on Combat Extended's point-defense turrets. Every other setting is left to you.
+Sets up UI Rethemed's main bar for the Genesis pack, turns on Combat Extended's point-defense turrets, and keeps beds assigned while colonists are away on caravans. Every other setting is left to you.
 
 [h2]Features[/h2]
 [list]
 [*]Sets up UI Rethemed's main bar: its buttons, groups and icons.
 [*]Turns on Combat Extended's CIWS setting, so point-defense turrets can shoot down incoming projectiles and drop pods.
+[*]Keeps beds assigned while colonists are away on caravans, through Use Bedrolls.
 [/list]
 
 [h2]How it works[/h2]
