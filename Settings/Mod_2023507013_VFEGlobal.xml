@@ -1,6 +1,7 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
 	<ModSettings Class="VEF.VFEGlobalSettings">
+    <disableCaching>False</disableCaching>
 		<toggablePatch>
 			<keys>
 				<li>AlphaGenes:Nocustomgenepacks</li>
@@ -9,8 +10,6 @@
 				<li>True</li>
 			</values>
 		</toggablePatch>
-		<disableCaching>False</disableCaching>
-		<hideRandomizeButtons>False</hideRandomizeButtons>
 		<weatherDamagesOptions>
 			<keys>
 				<li>VPE_Hurricane</li>
